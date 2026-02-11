@@ -62,6 +62,7 @@ public class ReceiverService {
     }
 
     public List<String> readMessages() {
+
         List<String> messages = new ArrayList<>();
         try (Consumer<String, String> consumer = consumerFactory.createConsumer()) {
             consumer.subscribe(Collections.singletonList(topicName));
